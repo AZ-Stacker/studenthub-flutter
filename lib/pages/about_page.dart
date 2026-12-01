@@ -9,9 +9,7 @@ class AboutPage extends StatelessWidget {
     final scheme = theme.colorScheme;
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('About'),
-      ),
+      appBar: AppBar(title: const Text('About')),
       body: ListView(
         children: [
           SizedBox(
@@ -25,10 +23,7 @@ class AboutPage extends StatelessWidget {
                     gradient: LinearGradient(
                       begin: Alignment.topLeft,
                       end: Alignment.bottomRight,
-                      colors: [
-                        scheme.primary,
-                        scheme.tertiary,
-                      ],
+                      colors: [scheme.primary, scheme.tertiary],
                     ),
                   ),
                 ),
@@ -68,9 +63,7 @@ class AboutPage extends StatelessWidget {
               style: theme.textTheme.titleMedium,
             ),
           ),
-          const Center(
-            child: Text('Version 1.0.0'),
-          ),
+          const Center(child: Text('Version 1.0.0')),
           const SizedBox(height: 16),
           const Padding(
             padding: EdgeInsets.symmetric(horizontal: 16),

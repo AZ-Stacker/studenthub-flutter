@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 class ProgrammePage extends StatelessWidget {
@@ -12,15 +11,14 @@ class ProgrammePage extends StatelessWidget {
       'name': 'Software Engineering',
       'code': 'SE',
       'icon': Icons.code_rounded,
-      'description':
-      'Study software development, programming, system design and software testing.',
+      'description': 'Study software development, programming, system design and software testing.',
       'students': '120 Students',
       'subjects': [
         'Programming Fundamentals',
         'Object-Oriented Programming',
         'Software Design',
         'Web Application Development',
-        'Software Testing'
+        'Software Testing',
       ],
       'color': Color(0xFF4568DC),
     },
@@ -28,15 +26,14 @@ class ProgrammePage extends StatelessWidget {
       'name': 'Data Management',
       'code': 'DM',
       'icon': Icons.storage_rounded,
-      'description':
-      'Learn database systems, data analytics, information storage and management.',
+      'description': 'Learn database systems, data analytics, information storage and management.',
       'students': '95 Students',
       'subjects': [
         'Database Management',
         'Data Structures',
         'Data Analytics',
         'Big Data',
-        'Information Management'
+        'Information Management',
       ],
       'color': Color(0xFF0D9488),
     },
@@ -44,15 +41,14 @@ class ProgrammePage extends StatelessWidget {
       'name': 'Artificial Intelligence',
       'code': 'AI',
       'icon': Icons.psychology_rounded,
-      'description':
-      'Explore artificial intelligence, machine learning and intelligent systems.',
+      'description': 'Explore artificial intelligence, machine learning and intelligent systems.',
       'students': '85 Students',
       'subjects': [
         'Artificial Intelligence',
         'Machine Learning',
         'Deep Learning',
         'Neural Networks',
-        'Data Mining'
+        'Data Mining',
       ],
       'color': Color(0xFF8B5CF6),
     },
@@ -60,15 +56,14 @@ class ProgrammePage extends StatelessWidget {
       'name': 'Computer Networking',
       'code': 'CN',
       'icon': Icons.lan_rounded,
-      'description':
-      'Understand computer networks, network security and communication systems.',
+      'description': 'Understand computer networks, network security and communication systems.',
       'students': '75 Students',
       'subjects': [
         'Computer Networks',
         'Network Security',
         'Cloud Computing',
         'Network Administration',
-        'Cybersecurity'
+        'Cybersecurity',
       ],
       'color': Color(0xFFEA8B32),
     },
@@ -77,14 +72,14 @@ class ProgrammePage extends StatelessWidget {
       'code': 'IS',
       'icon': Icons.computer_rounded,
       'description':
-      'Combine business knowledge with technology and information systems.',
+          'Combine business knowledge with technology and information systems.',
       'students': '90 Students',
       'subjects': [
         'Information Systems',
         'System Analysis',
         'Business Intelligence',
         'IT Project Management',
-        'Human Computer Interaction'
+        'Human Computer Interaction',
       ],
       'color': Color(0xFFDB6B82),
     },
@@ -100,7 +95,6 @@ class ProgrammePage extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-
               // HEADER
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 20, 20, 15),
@@ -161,10 +155,7 @@ class ProgrammePage extends StatelessWidget {
                   padding: const EdgeInsets.all(20),
                   decoration: BoxDecoration(
                     gradient: const LinearGradient(
-                      colors: [
-                        Color(0xFF173B67),
-                        Color(0xFF315F91),
-                      ],
+                      colors: [Color(0xFF173B67), Color(0xFF315F91)],
                     ),
                     borderRadius: BorderRadius.circular(18),
                   ),
@@ -245,10 +236,7 @@ class ProgrammePage extends StatelessWidget {
                 tabs: programmes.map((programme) {
                   return Tab(
                     text: programme['code'],
-                    icon: Icon(
-                      programme['icon'],
-                      size: 19,
-                    ),
+                    icon: Icon(programme['icon'], size: 19),
                   );
                 }).toList(),
               ),
@@ -264,7 +252,6 @@ class ProgrammePage extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-
                           // PROGRAMME CARD
                           Container(
                             width: double.infinity,
@@ -286,8 +273,7 @@ class ProgrammePage extends StatelessWidget {
                                       decoration: BoxDecoration(
                                         color: (programme['color'] as Color)
                                             .withOpacity(0.12),
-                                        borderRadius:
-                                        BorderRadius.circular(15),
+                                        borderRadius: BorderRadius.circular(15),
                                       ),
                                       child: Icon(
                                         programme['icon'],
@@ -303,8 +289,7 @@ class ProgrammePage extends StatelessWidget {
                                       ),
                                       decoration: BoxDecoration(
                                         color: const Color(0xFFEAF0F8),
-                                        borderRadius:
-                                        BorderRadius.circular(20),
+                                        borderRadius: BorderRadius.circular(20),
                                       ),
                                       child: Text(
                                         programme['code'],
@@ -386,54 +371,55 @@ class ProgrammePage extends StatelessWidget {
                               .asMap()
                               .entries
                               .map((entry) {
-                            return Container(
-                              margin: const EdgeInsets.only(bottom: 10),
-                              padding: const EdgeInsets.all(15),
-                              decoration: BoxDecoration(
-                                color: Colors.white,
-                                borderRadius: BorderRadius.circular(13),
-                              ),
-                              child: Row(
-                                children: [
-                                  Container(
-                                    width: 35,
-                                    height: 35,
-                                    decoration: BoxDecoration(
-                                      color: (programme['color'] as Color)
-                                          .withOpacity(0.10),
-                                      borderRadius:
-                                      BorderRadius.circular(10),
-                                    ),
-                                    child: Center(
-                                      child: Text(
-                                        '${entry.key + 1}',
-                                        style: TextStyle(
-                                          fontWeight: FontWeight.bold,
-                                          color: programme['color'],
+                                return Container(
+                                  margin: const EdgeInsets.only(bottom: 10),
+                                  padding: const EdgeInsets.all(15),
+                                  decoration: BoxDecoration(
+                                    color: Colors.white,
+                                    borderRadius: BorderRadius.circular(13),
+                                  ),
+                                  child: Row(
+                                    children: [
+                                      Container(
+                                        width: 35,
+                                        height: 35,
+                                        decoration: BoxDecoration(
+                                          color: (programme['color'] as Color)
+                                              .withOpacity(0.10),
+                                          borderRadius: BorderRadius.circular(
+                                            10,
+                                          ),
+                                        ),
+                                        child: Center(
+                                          child: Text(
+                                            '${entry.key + 1}',
+                                            style: TextStyle(
+                                              fontWeight: FontWeight.bold,
+                                              color: programme['color'],
+                                            ),
+                                          ),
                                         ),
                                       ),
-                                    ),
-                                  ),
-                                  const SizedBox(width: 13),
-                                  Expanded(
-                                    child: Text(
-                                      entry.value,
-                                      style: const TextStyle(
-                                        fontSize: 13,
-                                        fontWeight: FontWeight.w600,
-                                        color: Color(0xFF334155),
+                                      const SizedBox(width: 13),
+                                      Expanded(
+                                        child: Text(
+                                          entry.value,
+                                          style: const TextStyle(
+                                            fontSize: 13,
+                                            fontWeight: FontWeight.w600,
+                                            color: Color(0xFF334155),
+                                          ),
+                                        ),
                                       ),
-                                    ),
+                                      const Icon(
+                                        Icons.arrow_forward_ios_rounded,
+                                        size: 14,
+                                        color: Colors.grey,
+                                      ),
+                                    ],
                                   ),
-                                  const Icon(
-                                    Icons.arrow_forward_ios_rounded,
-                                    size: 14,
-                                    color: Colors.grey,
-                                  ),
-                                ],
-                              ),
-                            );
-                          })),
+                                );
+                              })),
 
                           const SizedBox(height: 15),
 
